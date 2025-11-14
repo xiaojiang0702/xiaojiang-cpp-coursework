@@ -161,7 +161,7 @@ std::ostream &operator<<(std::ostream &os, const Song &s){
        << s.title_ << " ("
        << s.duration_sec_ << "s) ";
     std::string rating_star(s.rating_, '*');
-    os << ratingStar;
+    os << rating_star;
     if(!s.tags_.empty()) {
         os << "  [tags: " << join_tags(s.tags_) << "]";
 
